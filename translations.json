@@ -1,0 +1,5630 @@
+{
+  "game": "Skelly Selest",
+  "target_version": "v9.3",
+  "original_data_win_sha256": "62a5d365fae1751faa788fa491b8dfc4b61884f86c928dc2e17181afa9a2eeb0",
+  "translator": "DragonRSTER",
+  "entries": [
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 28,
+      "h": "e5dbe0e9",
+      "zh": "圣徒教学"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 120,
+      "h": "1bbdee8c",
+      "zh": "秘宝宝库"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 188,
+      "h": "a0c2dfda",
+      "zh": "幽墓荒冢"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 256,
+      "h": "065402e8",
+      "zh": "行商幽灵"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 324,
+      "h": "4b8cca0d",
+      "zh": "恶意赐予"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 392,
+      "h": "92bbc66d",
+      "zh": "命运塔罗"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 460,
+      "h": "3d385445",
+      "zh": "幽冥澡堂"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 528,
+      "h": "da7f2e04",
+      "zh": "神圣圣殿"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 596,
+      "h": "e0e3732f",
+      "zh": "厄兆巨颅"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 664,
+      "h": "e4eb2575",
+      "zh": "阴湿墓穴"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 768,
+      "h": "b5494e23",
+      "zh": "大巫妖术师"
+    },
+    {
+      "code": "gml_GlobalScript_sAreaTitle",
+      "rel": 852,
+      "h": "8160d8ae",
+      "zh": "恶魔冥界领主"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 28,
+      "h": "0420e319",
+      "zh": "巫妖猎杀"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 72,
+      "h": "5e288ee2",
+      "zh": "恶魔猎杀"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 116,
+      "h": "853ff394",
+      "zh": "死灵斗技场"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 160,
+      "h": "ed1baf70",
+      "zh": "地牢朝圣"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 204,
+      "h": "3a3c3aa8",
+      "zh": "魔王连战"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 248,
+      "h": "84d5b33f",
+      "zh": "狂热卡牌"
+    },
+    {
+      "code": "gml_GlobalScript_sGameTypeName",
+      "rel": 292,
+      "h": "7028d30a",
+      "zh": "忏悔试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 272,
+      "h": "1fc0e707",
+      "zh": "×键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 316,
+      "h": "b93d3bce",
+      "zh": "○键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 360,
+      "h": "c11092bc",
+      "zh": "□键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 404,
+      "h": "a0252691",
+      "zh": "△键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 444,
+      "h": "29887a5f",
+      "zh": "Share键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 608,
+      "h": "4bd0a6a1",
+      "zh": "<未绑定>"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 644,
+      "h": "748684c9",
+      "zh": "左肩键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 680,
+      "h": "b9107dbe",
+      "zh": "右肩键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 716,
+      "h": "3ba65231",
+      "zh": "左扳机"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 752,
+      "h": "eb516802",
+      "zh": "右扳机"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 788,
+      "h": "2a78025d",
+      "zh": "选择键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 824,
+      "h": "e4bb9f1e",
+      "zh": "开始键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetButtonName",
+      "rel": 912,
+      "h": "7ae78cae",
+      "zh": "按键 "
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1120,
+      "h": "4bd0a6a1",
+      "zh": "<未绑定>"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1156,
+      "h": "b1e8a4e4",
+      "zh": "鼠标左键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1192,
+      "h": "eaf65904",
+      "zh": "鼠标右键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1228,
+      "h": "f182616f",
+      "zh": "鼠标中键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1264,
+      "h": "292fffe3",
+      "zh": "退格键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1300,
+      "h": "90ddf196",
+      "zh": "Tab键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1336,
+      "h": "dc8659db",
+      "zh": "回车键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1372,
+      "h": "2e544a29",
+      "zh": "Shift键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1408,
+      "h": "858e4ba7",
+      "zh": "Pause键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1444,
+      "h": "31a43fc9",
+      "zh": "大写锁定"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1480,
+      "h": "037c9684",
+      "zh": "Esc键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1516,
+      "h": "1f513adb",
+      "zh": "空格键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1552,
+      "h": "d42e708d",
+      "zh": "小键盘 9"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1588,
+      "h": "9776374b",
+      "zh": "小键盘 3"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1624,
+      "h": "c9aedb52",
+      "zh": "小键盘 1"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1660,
+      "h": "779ec60f",
+      "zh": "小键盘 7"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1696,
+      "h": "cf32fc7a",
+      "zh": "左方向键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1732,
+      "h": "db09c92d",
+      "zh": "上方向键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1768,
+      "h": "168c80cc",
+      "zh": "右方向键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1804,
+      "h": "558c49f4",
+      "zh": "下方向键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1840,
+      "h": "8aa318eb",
+      "zh": "Insert键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1876,
+      "h": "e2d0a549",
+      "zh": "Delete键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1912,
+      "h": "c58c04e8",
+      "zh": "Win键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1948,
+      "h": "99af6606",
+      "zh": "菜单键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 1984,
+      "h": "78cbc872",
+      "zh": "小键盘 0"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2020,
+      "h": "553ffc9f",
+      "zh": "小键盘 1"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2056,
+      "h": "0f122d4c",
+      "zh": "小键盘 2"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2092,
+      "h": "9e3f8185",
+      "zh": "小键盘 3"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2128,
+      "h": "30c13aba",
+      "zh": "小键盘 4"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2164,
+      "h": "7c7d08ab",
+      "zh": "小键盘 5"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2200,
+      "h": "021b4612",
+      "zh": "小键盘 6"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2236,
+      "h": "4c776a2b",
+      "zh": "小键盘 7"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2272,
+      "h": "d08cf97d",
+      "zh": "小键盘 8"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2308,
+      "h": "81c3ef68",
+      "zh": "小键盘 9"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2344,
+      "h": "59e79a8a",
+      "zh": "小键盘 *"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2380,
+      "h": "9b528cd2",
+      "zh": "小键盘 +"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2416,
+      "h": "25481129",
+      "zh": "小键盘 -"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2452,
+      "h": "82b9bd67",
+      "zh": "小键盘 ."
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2488,
+      "h": "30ec7610",
+      "zh": "小键盘 /"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2956,
+      "h": "a2d46e5c",
+      "zh": "小键盘锁定"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 2992,
+      "h": "1b686428",
+      "zh": "滚动锁定"
+    },
+    {
+      "code": "gml_GlobalScript_sGetKeyName",
+      "rel": 3388,
+      "h": "ad3ef6cb",
+      "zh": "Ñ键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetMouseName",
+      "rel": 24,
+      "h": "352649fd",
+      "zh": "鼠标左键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetMouseName",
+      "rel": 64,
+      "h": "aed36b23",
+      "zh": "鼠标右键"
+    },
+    {
+      "code": "gml_GlobalScript_sGetMouseName",
+      "rel": 104,
+      "h": "3fd25635",
+      "zh": "鼠标中键"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 40,
+      "h": "37ba6e65",
+      "zh": "骷髅炸弹兵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 456,
+      "h": "b0bb5856",
+      "zh": "唤墓者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 872,
+      "h": "e0e327f8",
+      "zh": "小骷髅"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 1288,
+      "h": "ee69e8ae",
+      "zh": "巨骨怪"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 1704,
+      "h": "f9ab5fd2",
+      "zh": "裂口吐息怪"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 2120,
+      "h": "a4481a43",
+      "zh": "骷髅榴弹兵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 2536,
+      "h": "4b52ce4e",
+      "zh": "僵尸炸弹"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 2952,
+      "h": "05c70ba0",
+      "zh": "腐蝇嗡嗡怪"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 3368,
+      "h": "4c876e93",
+      "zh": "行尸僵尸"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 3784,
+      "h": "43b669d2",
+      "zh": "小僵尸"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 4200,
+      "h": "d065359a",
+      "zh": "巨型尸魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 4616,
+      "h": "28f700b0",
+      "zh": "幽灵爆弹"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 5032,
+      "h": "65788bab",
+      "zh": "蓝幽灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 5448,
+      "h": "1cbec737",
+      "zh": "飘浮冤魂"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 5864,
+      "h": "e259fa2f",
+      "zh": "幻影幽魅"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 6280,
+      "h": "b5494e23",
+      "zh": "大巫妖术师"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 6696,
+      "h": "8160d8ae",
+      "zh": "恶魔冥界领主"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 7112,
+      "h": "78260e18",
+      "zh": "教团守卫者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 7528,
+      "h": "186d4831",
+      "zh": "被弃无头者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 7944,
+      "h": "fdb95cc1",
+      "zh": "罪孽怨灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 8360,
+      "h": "77e845f0",
+      "zh": "疫病宿主"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 8776,
+      "h": "07ccc285",
+      "zh": "震地恶魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 9192,
+      "h": "eaaedd45",
+      "zh": "喷吐恶魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 9608,
+      "h": "a61ef95e",
+      "zh": "空洞蜂群"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 10024,
+      "h": "feeed5d4",
+      "zh": "尊贵古骸"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 10440,
+      "h": "215756e0",
+      "zh": "初生小天使"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 10856,
+      "h": "2d37d793",
+      "zh": "恶意脑魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 11272,
+      "h": "6f0d0968",
+      "zh": "粘液魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 11688,
+      "h": "96e599a2",
+      "zh": "死神收割者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 12104,
+      "h": "6c7be413",
+      "zh": "巨颅骨蛇"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 12520,
+      "h": "ecb560b9",
+      "zh": "巨口吞噬兽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 12936,
+      "h": "07d29aae",
+      "zh": "灵魂风暴"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 13352,
+      "h": "2af44d9f",
+      "zh": "受诅幽灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 13768,
+      "h": "1cc55c9c",
+      "zh": "死灵主教"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 14184,
+      "h": "0767197c",
+      "zh": "哀嚎魂奴"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_CardInfo",
+      "rel": 14600,
+      "h": "f71a810d",
+      "zh": "混沌宝箱怪"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 88,
+      "h": "30497ff0",
+      "zh": "弹药装填"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 264,
+      "h": "02fd6030",
+      "zh": "神圣弹药装填"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 440,
+      "h": "0f983bed",
+      "zh": "子弹兄弟"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 616,
+      "h": "98315304",
+      "zh": "神圣子弹兄弟"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 792,
+      "h": "4d38b1e8",
+      "zh": "生命之心"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 968,
+      "h": "93823022",
+      "zh": "倍率冻结"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 1144,
+      "h": "619d77da",
+      "zh": "纯洁之心"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 1320,
+      "h": "ec6c45f3",
+      "zh": "灵魂弹药"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ConsumableInfo",
+      "rel": 1496,
+      "h": "ec6639b0",
+      "zh": "神圣灵魂弹药"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 28,
+      "h": "2cd95018",
+      "zh": "呵呵圣诞帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 248,
+      "h": "a581a251",
+      "zh": "南瓜糖果头"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 468,
+      "h": "cb3e229b",
+      "zh": "嘎嘎小黄鸭"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 688,
+      "h": "d8ae8777",
+      "zh": "二维菲斯帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 908,
+      "h": "39072135",
+      "zh": "铲子骑士盔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 1128,
+      "h": "fdf238df",
+      "zh": "美味粉红帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 1348,
+      "h": "8aabdf6c",
+      "zh": "欢乐宽边草帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 1568,
+      "h": "ad116a2e",
+      "zh": "你是个巫师帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 1788,
+      "h": "a6f8008a",
+      "zh": "杰森曲棍球面具"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 2008,
+      "h": "9d3d8d84",
+      "zh": "是我呀水管工"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 2228,
+      "h": "96b8d1f9",
+      "zh": "小丑惊魂头"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 2448,
+      "h": "7a42c3e4",
+      "zh": "惊声尖叫面具"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 2668,
+      "h": "47ea6ebb",
+      "zh": "斯特莱玛忍者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 2888,
+      "h": "f24924e9",
+      "zh": "邪恶小女巫帽"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 3108,
+      "h": "edf045d3",
+      "zh": "满面笑容"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 3328,
+      "h": "78a452a6",
+      "zh": "给你看个大眼珠"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_HatInfo",
+      "rel": 3548,
+      "h": "29aa2839",
+      "zh": "玛蒂大头菜"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 324,
+      "h": "59938395",
+      "zh": "弹药倍增器"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 376,
+      "h": "f40383f4",
+      "zh": "使你获得的所有手枪弹药翻倍。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 500,
+      "h": "94a78617",
+      "zh": "狙杀装填"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 552,
+      "h": "b5528149",
+      "zh": "手枪击杀也视为战斧击杀（可回复弹药）。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 676,
+      "h": "c130d4e1",
+      "zh": "多汁圣果"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 728,
+      "h": "b447ed2d",
+      "zh": "若生命较低，关卡结束时赐予生命之心。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 780,
+      "h": "0f875145",
+      "zh": "若生命较低，净化房间后恢复生命之心。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 904,
+      "h": "b9f577d5",
+      "zh": "圣徒板甲"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 956,
+      "h": "bdf0dc98",
+      "zh": "承受的伤害减半，但移动速度也会降低。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1080,
+      "h": "504e50f0",
+      "zh": "真名魔典"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1132,
+      "h": "4d74072b",
+      "zh": "对大巫妖术师造成的伤害提升 +50%。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1184,
+      "h": "c88ab70c",
+      "zh": "对恶魔冥界领主造成的伤害提升 +50%。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1236,
+      "h": "7cba83cc",
+      "zh": "对巫妖与恶魔领主造成的伤害提升 +50%。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1288,
+      "h": "7cba83cc",
+      "zh": "对巫妖与恶魔领主造成的伤害提升 +50%。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1412,
+      "h": "3b0de936",
+      "zh": "猩红圣化器"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1464,
+      "h": "bc7fef30",
+      "zh": "战斧击杀会生成环绕护体的弹幕球。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1588,
+      "h": "97200d20",
+      "zh": "瞬闪徽章"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1640,
+      "h": "4ea4d5c0",
+      "zh": "你的冲刺化为瞬间传送。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1764,
+      "h": "5185f17d",
+      "zh": "附魔邪刃"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1816,
+      "h": "27731462",
+      "zh": "提升战斧伤害，但你也会承受更多伤害。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1940,
+      "h": "0fcdf308",
+      "zh": "无睑魔瞳"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 1992,
+      "h": "b4f6ddc3",
+      "zh": "触碰坏蛋时不再伤己，反而会伤害敌人。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2116,
+      "h": "01e9dc2b",
+      "zh": "重磅爆弹"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2168,
+      "h": "2671d677",
+      "zh": "提升子弹伤害，但缩短射击射程。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2292,
+      "h": "b31bf7de",
+      "zh": "圣焰护卫"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2344,
+      "h": "ca1fe430",
+      "zh": "生生不息的神圣火焰将护佑着你。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2468,
+      "h": "c7680678",
+      "zh": "弹丸圣礼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2520,
+      "h": "0165e7ba",
+      "zh": "弹药装满时，你的子弹将获得神圣祝福。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2644,
+      "h": "1fe2d7d3",
+      "zh": "战刃圣礼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2696,
+      "h": "3b5e473e",
+      "zh": "战斧击杀敌人后，后续斩击将获得祝福。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2820,
+      "h": "dbbbc62f",
+      "zh": "神秘礼盒"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2872,
+      "h": "38b901bc",
+      "zh": "每关开局都将获得一份惊喜好礼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 2924,
+      "h": "ec3104e5",
+      "zh": "每净化一个房间都将获得一份惊喜好礼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3048,
+      "h": "dfcd2f57",
+      "zh": "赦免光环"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3100,
+      "h": "067b84ff",
+      "zh": "在绝境阵亡之际，重燃你的灵魂。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3224,
+      "h": "0fe81de4",
+      "zh": "归巢弹药"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3276,
+      "h": "a0c6cd26",
+      "zh": "你的子弹会自动追踪最近的敌人。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3400,
+      "h": "4b18784c",
+      "zh": "忏悔颅碗"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3452,
+      "h": "07a776a1",
+      "zh": "战斧击杀敌人时有概率赐予生命之心。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3576,
+      "h": "228df4bd",
+      "zh": "骷髅万能钥"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3628,
+      "h": "54cb45b9",
+      "zh": "请问这把古老的骨钥究竟能开启何处？"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3680,
+      "h": "c71d38db",
+      "zh": "这把古老骨钥可以打开恶魔领主的巢穴！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3804,
+      "h": "c27a0379",
+      "zh": "扩容弹仓"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3856,
+      "h": "3782669e",
+      "zh": "使你的最大弹药携带量翻倍。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 3980,
+      "h": "6b2a13c3",
+      "zh": "飞翼之靴"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4032,
+      "h": "a3b6b1f3",
+      "zh": "提升你的基础奔跑移动速度。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4156,
+      "h": "54875d54",
+      "zh": "震地横扫"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4208,
+      "h": "6ed4d118",
+      "zh": "挥舞战斧时会向前发射一道冲击波。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4332,
+      "h": "c473d018",
+      "zh": "白骨粉尘"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4384,
+      "h": "29d4b3eb",
+      "zh": "每关结束时为你自动装满弹药。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4436,
+      "h": "35cee486",
+      "zh": "净化房间后自动装满弹药。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4560,
+      "h": "13437ae3",
+      "zh": "迅捷精钢"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4612,
+      "h": "c0771d3a",
+      "zh": "让你以更快的速度挥舞战斧。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4736,
+      "h": "e30b5fb4",
+      "zh": "幸运魔爪"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4788,
+      "h": "cfadd75d",
+      "zh": "你将获得不可思议的绝佳好运。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4912,
+      "h": "7a9ebf1a",
+      "zh": "白骨低语者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 4964,
+      "h": "5a7a3cd8",
+      "zh": "战斧击杀敌人时有概率掉落消耗品。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5088,
+      "h": "84b5f8ee",
+      "zh": "天选之人"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5140,
+      "h": "eede1b68",
+      "zh": "受伤时将降下天界雷霆轰击四周。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5264,
+      "h": "eb54ad59",
+      "zh": "庇护护符"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5316,
+      "h": "41a84459",
+      "zh": "赋予 33% 概率闪避所受伤害。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5440,
+      "h": "e03d1d37",
+      "zh": "长柄精钢"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5492,
+      "h": "05c62324",
+      "zh": "战斧挥击变慢，但攻击范围大幅增加。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5616,
+      "h": "f5ef3f87",
+      "zh": "血脉净化器"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5668,
+      "h": "2a54573b",
+      "zh": "所有获得的生命之心都将化为纯洁之心。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5792,
+      "h": "e5e12dd5",
+      "zh": "灵魂粉尘"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5844,
+      "h": "c394dc36",
+      "zh": "每关开局额外获得灵魂炸弹。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 5896,
+      "h": "dacfe0ed",
+      "zh": "净化房间后为你补给灵魂炸弹。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6020,
+      "h": "f8eea8db",
+      "zh": "混沌祝福"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6072,
+      "h": "112274c7",
+      "zh": "造成的伤害有概率翻倍或减半。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6196,
+      "h": "22b33674",
+      "zh": "混沌印记"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6248,
+      "h": "922c32e9",
+      "zh": "消耗品数量有概率翻倍或减半。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6372,
+      "h": "d15c70af",
+      "zh": "混沌厄咒"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6424,
+      "h": "9a364371",
+      "zh": "受到的伤害有概率翻倍或减半。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6548,
+      "h": "29a01512",
+      "zh": "裂纹沙漏"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6600,
+      "h": "807ab797",
+      "zh": "受伤后的无敌时间大幅延长。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6724,
+      "h": "35b31699",
+      "zh": "天界圣宝"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6776,
+      "h": "cd52adf7",
+      "zh": "蒙受天恩祝福，分数直接增加 +666。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6900,
+      "h": "a7f871a1",
+      "zh": "嗜血獠牙"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 6952,
+      "h": "323b062c",
+      "zh": "挥斧时会自动突进至远处的敌人身旁。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7076,
+      "h": "4ac9554a",
+      "zh": "霰弹喷射"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7128,
+      "h": "b9a5711d",
+      "zh": "手枪射击化作一片密集霰弹。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7252,
+      "h": "9eebd3ec",
+      "zh": "小骷髅使魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7304,
+      "h": "010ce2f2",
+      "zh": "一只由复活骷髅化作的友善随从。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7428,
+      "h": "b2f2f670",
+      "zh": "小颅骨使魔"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7480,
+      "h": "063357c0",
+      "zh": "一只由复活颅骨化作的友善随从。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7604,
+      "h": "520fa676",
+      "zh": "双生斩击"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_ItemInfo",
+      "rel": 7656,
+      "h": "be2d2e37",
+      "zh": "挥舞战斧时会同时发动一次反向斩击。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 76,
+      "h": "7a05b2a0",
+      "zh": "命运随机试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 128,
+      "h": "b6b520e3",
+      "zh": "让全知全能的神明为你裁定试炼！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 180,
+      "h": "12cc6b6a",
+      "zh": "完成其余所有毁灭试炼即可解锁。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 408,
+      "h": "87bba686",
+      "zh": "巫妖无伤试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 460,
+      "h": "f3e1cf6c",
+      "zh": "仅凭虔诚信仰守护己身，无伤净化大巫妖！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 512,
+      "h": "e5b13907",
+      "zh": "击败三种形态的大巫妖术师即可解锁。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 740,
+      "h": "e6a9ed5e",
+      "zh": "恶魔无伤试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 792,
+      "h": "27bc39c1",
+      "zh": "仅凭虔诚信仰守护己身，无伤净化恶魔领主！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 844,
+      "h": "5831a3ef",
+      "zh": "击败三种形态的恶魔领主即可解锁。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1072,
+      "h": "f7e643a5",
+      "zh": "斗技场生存试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1124,
+      "h": "aae203a6",
+      "zh": "在血腥折磨的斗技场中存活 60 秒！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1176,
+      "h": "117edd92",
+      "zh": "通过一次死灵斗技场即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1404,
+      "h": "67e194a5",
+      "zh": "斗技场屠戮试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1456,
+      "h": "8b785654",
+      "zh": "杀出一条血路，达成 x25 分数倍率！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1508,
+      "h": "117edd92",
+      "zh": "通过一次死灵斗技场即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1736,
+      "h": "9488162c",
+      "zh": "地牢无光试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1788,
+      "h": "48c259bc",
+      "zh": "在幽暗迷宫之中讨伐恶魔领主！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 1840,
+      "h": "f1ac6e28",
+      "zh": "通关一次地牢朝圣即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2068,
+      "h": "caa5455d",
+      "zh": "地牢迷网试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2120,
+      "h": "4040bb51",
+      "zh": "逃出令人迷失心智的思索迷宫！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2172,
+      "h": "f1ac6e28",
+      "zh": "通关一次地牢朝圣即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2400,
+      "h": "71a3aa50",
+      "zh": "狂热爆弹卡牌试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2452,
+      "h": "abb42042",
+      "zh": "击败痴迷爆炸快感的狂热恶魔牌手！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2504,
+      "h": "3e05ab79",
+      "zh": "赢得狂热卡牌对局即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2732,
+      "h": "a7748978",
+      "zh": "黑白视界救赎试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 2784,
+      "h": "bad6caf0",
+      "zh": "在黑白迷境的三重领域中净化恶魂！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3064,
+      "h": "a115d225",
+      "zh": "错乱视界救赎试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3116,
+      "h": "7f564a26",
+      "zh": "在错乱崩坏的三重领域中净化恶魂！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3396,
+      "h": "5b622699",
+      "zh": "狂热混沌卡牌试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3448,
+      "h": "f8ba8c02",
+      "zh": "击败受困于混沌之境的恶魔牌手！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3500,
+      "h": "3e05ab79",
+      "zh": "赢得狂热卡牌对局即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3728,
+      "h": "d0645eac",
+      "zh": "群魔无伤试炼"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3780,
+      "h": "4baa5fe6",
+      "zh": "仅凭信仰护体，无伤净化冥界冠军们！"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_TrialsInfo",
+      "rel": 3832,
+      "h": "36d97383",
+      "zh": "净化三位冥界冠军即可解锁此试炼。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 80,
+      "h": "78260e18",
+      "zh": "教团守卫者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 180,
+      "h": "6cc450da",
+      "zh": "天界圣徒教团的正规惩戒者，手持"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 232,
+      "h": "5275b9df",
+      "zh": "敕令炽天使战斧与白骨爆裂枪。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 284,
+      "h": "2fd843ac",
+      "zh": "天界守卫者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 564,
+      "h": "186d4831",
+      "zh": "被弃无头者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 664,
+      "h": "87f6aeb0",
+      "zh": "经由幽暗仪式，衰朽的堕落者得以"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 716,
+      "h": "c8dc8240",
+      "zh": "浸染强悍的巫妖白骨巫术。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 768,
+      "h": "51013e39",
+      "zh": "堕落无头者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1048,
+      "h": "fdb95cc1",
+      "zh": "罪孽怨灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1148,
+      "h": "88795291",
+      "zh": "挣脱炼狱枷锁的恶意亡魂，心中仍"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1200,
+      "h": "ad9ca395",
+      "zh": "怀着对复仇的炽烈渴望。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1252,
+      "h": "a0cc3711",
+      "zh": "复仇幽影"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1532,
+      "h": "77e845f0",
+      "zh": "疫病宿主"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1632,
+      "h": "5ff5af22",
+      "zh": "未曾忏悔的罪孽折磨着受难躯壳，"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1684,
+      "h": "528f581f",
+      "zh": "唯怜悯赦免等待着值得救赎之人。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 1736,
+      "h": "5f26fd1c",
+      "zh": "疫病哀魂"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2016,
+      "h": "feeed5d4",
+      "zh": "尊贵古骸"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2116,
+      "h": "01e8dc2e",
+      "zh": "在绝望的时代，上古衰朽容器得以"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2168,
+      "h": "98f66999",
+      "zh": "重见天日，再燃往昔净化之火。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2220,
+      "h": "3a4260e7",
+      "zh": "古尊残骸"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2500,
+      "h": "215756e0",
+      "zh": "初生小天使"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2600,
+      "h": "3f7cb95e",
+      "zh": "即便年幼纯真，也无法免于肩负"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2652,
+      "h": "d144611c",
+      "zh": "天界圣徒涤荡炼狱的神圣天职。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2704,
+      "h": "0ca6b732",
+      "zh": "圣洁小天使"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 2984,
+      "h": "2af44d9f",
+      "zh": "受诅幽灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3084,
+      "h": "02858821",
+      "zh": "枯槁的游魂受原始执念所驱使，"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3136,
+      "h": "affe5cf3",
+      "zh": "得以在世间永续游荡不灭。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3188,
+      "h": "021b28ee",
+      "zh": "空洞幽灵"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3468,
+      "h": "b0bb5856",
+      "zh": "唤墓者"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3568,
+      "h": "a3238f85",
+      "zh": "贪婪吞噬邪念的食尸鬼，能够将"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3620,
+      "h": "3fd95502",
+      "zh": "罪孽之流重铸为白骨畸变魔物。"
+    },
+    {
+      "code": "gml_GlobalScript_sInit_VesselInfo",
+      "rel": 3672,
+      "h": "3edc22cf",
+      "zh": "唤死者"
+    },
+    {
+      "code": "gml_GlobalScript_sMnDrawPages",
+      "rel": 168,
+      "h": "0a30a815",
+      "zh": "页码"
+    },
+    {
+      "code": "gml_GlobalScript_sNewUnlock",
+      "rel": 80,
+      "h": "76f144b7",
+      "zh": "解锁新帽子："
+    },
+    {
+      "code": "gml_GlobalScript_sNewUnlock",
+      "rel": 740,
+      "h": "3b6dd359",
+      "zh": "收集新卡牌："
+    },
+    {
+      "code": "gml_GlobalScript_sNewUnlock",
+      "rel": 1276,
+      "h": "1a25d86e",
+      "zh": "解锁新容器："
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 560,
+      "h": "5922d964",
+      "zh": "科莫诺德"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 596,
+      "h": "40f6cce3",
+      "zh": "奥罗利奇"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 632,
+      "h": "a5b64d00",
+      "zh": "多拉缪斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 668,
+      "h": "a235301d",
+      "zh": "布里图莫兹"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 704,
+      "h": "030ad91c",
+      "zh": "索格罗祖尔"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 740,
+      "h": "9471af8e",
+      "zh": "萨戈蒙"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 776,
+      "h": "37e4ffe3",
+      "zh": "伊西莱兹"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 812,
+      "h": "34742127",
+      "zh": "佐林努斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 848,
+      "h": "43999439",
+      "zh": "索兹加萨尔"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 884,
+      "h": "a7531ab3",
+      "zh": "沃拉纳斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 920,
+      "h": "e4cb038f",
+      "zh": "阿尔莫斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 956,
+      "h": "406e2c5c",
+      "zh": "拉纳扎赫"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 992,
+      "h": "0395a1c7",
+      "zh": "西库拉斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1028,
+      "h": "1394ec51",
+      "zh": "扎克梅奇"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1064,
+      "h": "9746f4e5",
+      "zh": "瓦尔格罗莫斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1100,
+      "h": "373f2c78",
+      "zh": "德鲁特雷斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1136,
+      "h": "9d51cb27",
+      "zh": "佐克索克斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1172,
+      "h": "659651e4",
+      "zh": "斯莱尔穆"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1208,
+      "h": "eb60bf00",
+      "zh": "基格劳"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1244,
+      "h": "5b4e4305",
+      "zh": "内科尔萨斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1280,
+      "h": "3fe7abba",
+      "zh": "诺斯特拉奥尔"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1316,
+      "h": "29123f55",
+      "zh": "皮乌尔塞斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1352,
+      "h": "0aff026d",
+      "zh": "德雷尔萨姆"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1388,
+      "h": "9f291861",
+      "zh": "诺克西奥赫"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1424,
+      "h": "2905c92a",
+      "zh": "克赫克斯特伦"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1460,
+      "h": "53530b61",
+      "zh": "斯拉尔哲"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1496,
+      "h": "1f4f1a5f",
+      "zh": "古尔齐斯"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1532,
+      "h": "351bad4c",
+      "zh": "雷尔克苏尔"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1568,
+      "h": "af35aac3",
+      "zh": "奥尔凯特罗尔"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1604,
+      "h": "1dd22963",
+      "zh": "穆尔萨"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1640,
+      "h": "22c3a86f",
+      "zh": "鲍尚"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1676,
+      "h": "5fb53484",
+      "zh": "埃格里乌"
+    },
+    {
+      "code": "gml_GlobalScript_sNG_DemonName",
+      "rel": 1712,
+      "h": "f64dc504",
+      "zh": "斯蒂亚兹"
+    },
+    {
+      "code": "gml_GlobalScript_sScoreTip_GetNth",
+      "rel": 108,
+      "h": "6bde0b83",
+      "zh": "名"
+    },
+    {
+      "code": "gml_GlobalScript_sScoreTip_GetNth",
+      "rel": 156,
+      "h": "56af4bde",
+      "zh": "名"
+    },
+    {
+      "code": "gml_GlobalScript_sScoreTip_GetNth",
+      "rel": 204,
+      "h": "05160390",
+      "zh": "名"
+    },
+    {
+      "code": "gml_GlobalScript_sScoreTip_GetNth",
+      "rel": 252,
+      "h": "4573a839",
+      "zh": "名"
+    },
+    {
+      "code": "gml_GlobalScript_sScoreTip_GetNth",
+      "rel": 272,
+      "h": "6bde0b83",
+      "zh": "名"
+    },
+    {
+      "code": "gml_GlobalScript_sThemeName",
+      "rel": 28,
+      "h": "2cd020f7",
+      "zh": "白骨荒原"
+    },
+    {
+      "code": "gml_GlobalScript_sThemeName",
+      "rel": 72,
+      "h": "37bd4e01",
+      "zh": "血肉花园"
+    },
+    {
+      "code": "gml_GlobalScript_sThemeName",
+      "rel": 116,
+      "h": "551dcc8d",
+      "zh": "亡魂墓城"
+    },
+    {
+      "code": "gml_GlobalScript_sVsUnl_HuskBone",
+      "rel": 332,
+      "h": "442fb351",
+      "zh": "发现古骸遗骨！"
+    },
+    {
+      "code": "gml_Object_Bls_BlessHero_Down_Step_0",
+      "rel": 348,
+      "h": "8e89b269",
+      "zh": "· ……天界圣光庇佑于你…… ·"
+    },
+    {
+      "code": "gml_Object_Bth_Bg_Alarm_0",
+      "rel": 0,
+      "h": "76868065",
+      "zh": "该死的骷髅们老往俺澡盆里扔垃圾！"
+    },
+    {
+      "code": "gml_Object_Bth_Bg_Step_0",
+      "rel": 96,
+      "h": "76868065",
+      "zh": "该死的骷髅们老往俺澡盆里扔垃圾！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 248,
+      "h": "8b986aea",
+      "zh": "嘿嘿……你个傻瓜蛋！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 484,
+      "h": "c88c92f0",
+      "zh": "嘎啊……求你别扔那个！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 820,
+      "h": "881b7d12",
+      "zh": "拿走你的破骨头垃圾，滚远点！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 832,
+      "h": "3f909f9d",
+      "zh": "喂，你的破烂自己拿去扔垃圾桶！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 844,
+      "h": "f7229990",
+      "zh": "傻骷髅，这玩意儿还给你！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 900,
+      "h": "be452241",
+      "zh": "不错嘛……"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 912,
+      "h": "4f759e99",
+      "zh": "哦吼……"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 924,
+      "h": "5aa7c729",
+      "zh": "谢啦……"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 960,
+      "h": "f7c0b069",
+      "zh": "这个归你啦！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Step_0",
+      "rel": 972,
+      "h": "3af238d3",
+      "zh": "跟你换啦！"
+    },
+    {
+      "code": "gml_Object_Bth_Dude_Arms_Other_7",
+      "rel": 48,
+      "h": "f979d9e7",
+      "zh": "哦吼，正好是俺想要的……谢啦！"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Mask_Collision_Hero",
+      "rel": 120,
+      "h": "1c2bbefa",
+      "zh": "好歹你身上没啥垃圾好往里扔的，嘿嘿！"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Alarm_11",
+      "rel": 8,
+      "h": "a46fd8d7",
+      "zh": "嗯……或许我还是不扔了吧……"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Alarm_11",
+      "rel": 148,
+      "h": "a46fd8d7",
+      "zh": "嗯……或许我还是不扔了吧……"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Draw_0",
+      "rel": 472,
+      "h": "3700917e",
+      "zh": "我该把什么扔进去呢？"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Draw_0",
+      "rel": 856,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_Bth_Throw_Draw_0",
+      "rel": 900,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cds_ButtonTips_Draw_0",
+      "rel": 64,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_Cds_ButtonTips_Draw_0",
+      "rel": 124,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 404,
+      "h": "9a23c4d0",
+      "zh": "蓝方获胜！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 572,
+      "h": "949cc432",
+      "zh": "红方获胜！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 716,
+      "h": "61d7e06a",
+      "zh": "平局！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 776,
+      "h": "d0ab38a3",
+      "zh": "你赢了！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 1244,
+      "h": "91730330",
+      "zh": "你输了！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Create_0",
+      "rel": 1284,
+      "h": "61d7e06a",
+      "zh": "平局！"
+    },
+    {
+      "code": "gml_Object_Cds_End_Draw_0",
+      "rel": 2288,
+      "h": "134439da",
+      "zh": "蓝方胜场："
+    },
+    {
+      "code": "gml_Object_Cds_End_Draw_0",
+      "rel": 2804,
+      "h": "22e677fc",
+      "zh": "红方胜场："
+    },
+    {
+      "code": "gml_Object_Cds_End_Draw_0",
+      "rel": 3268,
+      "h": "2229ddc5",
+      "zh": "当前连胜："
+    },
+    {
+      "code": "gml_Object_Cds_End_Draw_0",
+      "rel": 3920,
+      "h": "14acdf6a",
+      "zh": "最高连胜："
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 296,
+      "h": "efe4edb6",
+      "zh": "蓝方"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 304,
+      "h": "4698b8d0",
+      "zh": "先攻！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 316,
+      "h": "89ae673c",
+      "zh": "先手！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 328,
+      "h": "b2b9c549",
+      "zh": "先出牌！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 340,
+      "h": "a7937b64",
+      "zh": "抢得先机！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 436,
+      "h": "8f5fd5a9",
+      "zh": "你"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 444,
+      "h": "9d248136",
+      "zh": "先攻！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 456,
+      "h": "cced28c6",
+      "zh": "先手！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 468,
+      "h": "e6f07d43",
+      "zh": "先出牌！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 480,
+      "h": "a7937b64",
+      "zh": "抢得先机！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 928,
+      "h": "19205e45",
+      "zh": "红方"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 936,
+      "h": "4698b8d0",
+      "zh": "先攻！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 948,
+      "h": "89ae673c",
+      "zh": "先手！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 960,
+      "h": "b2b9c549",
+      "zh": "先出牌！"
+    },
+    {
+      "code": "gml_Object_Cds_TurnDecider_Bullet_Step_0",
+      "rel": 972,
+      "h": "a7937b64",
+      "zh": "抢得先机！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 44,
+      "h": "523eced6",
+      "zh": "向你问好，懵懂未开的灵魂，"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 72,
+      "h": "4eaf60aa",
+      "zh": "热烈欢迎来到《狂热卡牌》！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 100,
+      "h": "96e68d09",
+      "zh": "看你一脸茫然，似乎有些困惑？"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 128,
+      "h": "06f4768b",
+      "zh": "切莫焦急，这就由我来为你讲清"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 156,
+      "h": "85eccc6a",
+      "zh": "这套九宫卡牌对决的玩法规则！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 232,
+      "h": "4cd35db8",
+      "zh": "双方玩家各持 5 张随机卡牌，"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 260,
+      "h": "5f861085",
+      "zh": "轮流将手中的一张卡牌放置到"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 288,
+      "h": "acddce44",
+      "zh": "棋盘之上。对局的唯一目标，便是"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 316,
+      "h": "e738093a",
+      "zh": "在所有卡牌落定之时，比你的对手"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 344,
+      "h": "06fac4ea",
+      "zh": "占据更多棋盘上的卡牌！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 420,
+      "h": "1d7df017",
+      "zh": "每张卡牌四边各有一个力量数值。"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 448,
+      "h": "d64629e7",
+      "zh": "若想捕获敌方卡牌，需将你的牌"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 476,
+      "h": "c8544afd",
+      "zh": "置于其相邻格；只要我方朝向的"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 504,
+      "h": "4c04854a",
+      "zh": "数值大于对方贴邻一侧的数值，"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 532,
+      "h": "559a9482",
+      "zh": "那颗罪恶之魂便归你所有啦！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 608,
+      "h": "7c790703",
+      "zh": "若你在捕获敌牌时，所置卡牌的"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 636,
+      "h": "5fa559e5",
+      "zh": "力量数值至少达到敌方贴邻数值的"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 664,
+      "h": "e16ef4de",
+      "zh": "两倍，那势不可挡的碾压威力便会"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 692,
+      "h": "ad47c27e",
+      "zh": "引发一连串连锁叛变翻转，令敌阵"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 720,
+      "h": "0002228a",
+      "zh": "接连倒戈归顺于你……嘿嘿！"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 796,
+      "h": "704dd09f",
+      "zh": "某些特殊卡牌还拥有非常"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 824,
+      "h": "51ca26a9",
+      "zh": "古怪离奇的独特效果哦……"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 984,
+      "h": "eadf301c",
+      "zh": "至此，你已掌握了全部核心要领。"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 1012,
+      "h": "6ee005a3",
+      "zh": "我相信凭你的聪慧，定能亲自领悟"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 1040,
+      "h": "475b8a64",
+      "zh": "余下的策略精妙之处；祝你在往后"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 1068,
+      "h": "09ed80cb",
+      "zh": "的卡牌交锋中尽享无穷乐趣……"
+    },
+    {
+      "code": "gml_Object_CdsTut_Talk_Alarm_0",
+      "rel": 1096,
+      "h": "56f649b7",
+      "zh": "啊哈哈哈哈哈……嘿嘿！"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 112,
+      "h": "8bc37af2",
+      "zh": "苦难选中了你……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 124,
+      "h": "10c3d5f4",
+      "zh": "我们正审视着你的命运……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 136,
+      "h": "8ca6c2d4",
+      "zh": "绝望笼罩着你的前路……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 148,
+      "h": "bb7cd8b8",
+      "zh": "命运已背叛了你……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 160,
+      "h": "5c08626e",
+      "zh": "新的罪恶正等待着你……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 172,
+      "h": "5f640702",
+      "zh": "我们的兴致正在消退……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 184,
+      "h": "2a581479",
+      "zh": "你的灵魂属于我们……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 196,
+      "h": "978bbaf0",
+      "zh": "我们将把你吞噬殆尽……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 208,
+      "h": "4066b053",
+      "zh": "我们怜悯着你……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 240,
+      "h": "91c2ad70",
+      "zh": "虚弱的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 252,
+      "h": "ba9d78fc",
+      "zh": "乏味的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 264,
+      "h": "5945a740",
+      "zh": "不配的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 276,
+      "h": "dce656a6",
+      "zh": "悲惨的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 288,
+      "h": "eafa325b",
+      "zh": "天真的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 300,
+      "h": "440f4c9d",
+      "zh": "渺小的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 312,
+      "h": "a6b79faf",
+      "zh": "阴郁的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 324,
+      "h": "4c61a6f0",
+      "zh": "可怜的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 336,
+      "h": "915473d6",
+      "zh": "轻浮的"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 372,
+      "h": "192c13ef",
+      "zh": "容器……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 384,
+      "h": "b04fdcc6",
+      "zh": "蠢货……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 396,
+      "h": "4038813b",
+      "zh": "灵魂……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 408,
+      "h": "1525b590",
+      "zh": "玩偶……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 420,
+      "h": "fd901528",
+      "zh": "稚子……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 432,
+      "h": "c2ef56fa",
+      "zh": "贱民……"
+    },
+    {
+      "code": "gml_Object_ChBl_Title_Create_0",
+      "rel": 484,
+      "h": "9c5cc309",
+      "zh": "选择你的神圣赐福……"
+    },
+    {
+      "code": "gml_Object_Cmp_Beastiary_Draw_0",
+      "rel": 10528,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cmp_CardCollection_Draw_0",
+      "rel": 3272,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cmp_ChooseScores_Create_0",
+      "rel": 36,
+      "h": "1ceb25e6",
+      "zh": "本地高分榜"
+    },
+    {
+      "code": "gml_Object_Cmp_ChooseScores_Create_0",
+      "rel": 96,
+      "h": "908ba24b",
+      "zh": "在线高分榜"
+    },
+    {
+      "code": "gml_Object_Cmp_ChooseScores_Create_0",
+      "rel": 180,
+      "h": "1742e95c",
+      "zh": "排行榜"
+    },
+    {
+      "code": "gml_Object_Cmp_Diablocania_Draw_0",
+      "rel": 4304,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 1344,
+      "h": "2f19fe37",
+      "zh": "最高波次："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 1388,
+      "h": "6817c41d",
+      "zh": "最高首领："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 1408,
+      "h": "741ad204",
+      "zh": "神圣胜场："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 1908,
+      "h": "5ab430b9",
+      "zh": "黯然败场："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 1928,
+      "h": "65bc21fa",
+      "zh": "容器阵亡："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 2428,
+      "h": "0d0310f4",
+      "zh": "累计赢取卡牌："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 2448,
+      "h": "604e7224",
+      "zh": "斩杀恶魂："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 2948,
+      "h": "92e361a4",
+      "zh": "最高连胜："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 2968,
+      "h": "94cdb41f",
+      "zh": "累计总分："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 3468,
+      "h": "648114d3",
+      "zh": "平均连胜："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 3488,
+      "h": "09d3ae6a",
+      "zh": "平均分数："
+    },
+    {
+      "code": "gml_Object_Cmp_GmTpStats_Draw_0",
+      "rel": 4612,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cmp_Itemography_Alarm_1",
+      "rel": 92,
+      "h": "5dd61481",
+      "zh": "我尚未蒙受过这份圣礼的赐福。"
+    },
+    {
+      "code": "gml_Object_Cmp_Itemography_Draw_0",
+      "rel": 2360,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 36,
+      "h": "32d02bbb",
+      "zh": "怪物图鉴"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 96,
+      "h": "b5966b7c",
+      "zh": "首领图鉴"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 156,
+      "h": "df31add9",
+      "zh": "道具图鉴"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 216,
+      "h": "f7798284",
+      "zh": "卡牌收藏"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 276,
+      "h": "1742e95c",
+      "zh": "排行榜"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 336,
+      "h": "180f1e26",
+      "zh": "模式统计"
+    },
+    {
+      "code": "gml_Object_Cmp_Main_Create_0",
+      "rel": 420,
+      "h": "34cffa8c",
+      "zh": "魔导图鉴"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 1008,
+      "h": "6a1cac71",
+      "zh": "最高分："
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 2568,
+      "h": "39316884",
+      "zh": "· …… 正在连接 …… ·"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 2704,
+      "h": "4529b70f",
+      "zh": "· …… 你尚无分数记录 …… ·"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 3900,
+      "h": "19119e67",
+      "zh": "顶尖强者"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 3940,
+      "h": "bb0347a4",
+      "zh": "你自己"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 3980,
+      "h": "2e4b9cc2",
+      "zh": "好友榜单"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 4156,
+      "h": "2df5712e",
+      "zh": "切换容器"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 4244,
+      "h": "f1dac355",
+      "zh": "切换模式"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 4336,
+      "h": "dfc3376b",
+      "zh": "切换榜单"
+    },
+    {
+      "code": "gml_Object_Cmp_Scores_Draw_0",
+      "rel": 4404,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Con_Cards_Step_0",
+      "rel": 580,
+      "h": "73e21d66",
+      "zh": "俺不跟你们玩这玩意儿啦！"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 80,
+      "h": "ea8dbe7b",
+      "zh": "古老预言曾告诫，若地狱亡魂人满为患，"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 132,
+      "h": "92b5a5ff",
+      "zh": "邪恶亡灵便会涌出深渊，席卷人间"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 184,
+      "h": "8e2c6a3f",
+      "zh": "并直逼天堂之门。"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 236,
+      "h": "4985f013",
+      "zh": "于是，天界圣徒教团派遣了"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 288,
+      "h": "f5c9f238",
+      "zh": "守卫者容器，前去荡平地狱恶魂。"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 360,
+      "h": "b159eef1",
+      "zh": "而你，正是这样一位神圣的天界守卫者！"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 412,
+      "h": "a99265a1",
+      "zh": "踏入毁灭的地狱风暴之中，"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 464,
+      "h": "33acd304",
+      "zh": "净化那些亵渎神明的罪孽大军吧。"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 516,
+      "h": "0942cd8f",
+      "zh": "天堂之门会就此沦丧于堕落之中吗？"
+    },
+    {
+      "code": "gml_Object_Con_Intro_Alarm_0",
+      "rel": 568,
+      "h": "6b73da6e",
+      "zh": "圣洁的命运，就托付于你手……"
+    },
+    {
+      "code": "gml_Object_Crd_Tarot_Create_0",
+      "rel": 116,
+      "h": "ac664a12",
+      "zh": "命运正在召唤……"
+    },
+    {
+      "code": "gml_Object_Crd_Tarot_Create_0",
+      "rel": 168,
+      "h": "b6fc9952",
+      "zh": "但请务必……慎重抉择……"
+    },
+    {
+      "code": "gml_Object_Crd_Tarot_Alarm_6",
+      "rel": 260,
+      "h": "c4274e32",
+      "zh": "毁灭降临之日，比你想象的更近。"
+    },
+    {
+      "code": "gml_Object_Crd_Tarot_Alarm_6",
+      "rel": 300,
+      "h": "3c3ed0f5",
+      "zh": "唉……你的厄运早已悄然降临。"
+    },
+    {
+      "code": "gml_Object_Crd_Tarot_Alarm_6",
+      "rel": 340,
+      "h": "ef1cc8ea",
+      "zh": "嘎……快滚吧，你这污秽的受诅之物！"
+    },
+    {
+      "code": "gml_Object_Dun_ClosedDoor_DemonOutside_Step_0",
+      "rel": 148,
+      "h": "1dc2ebd9",
+      "zh": "我必须先救赎那颗堕落之魂……"
+    },
+    {
+      "code": "gml_Object_Dun_ClosedDoor_DemonOutside_Step_0",
+      "rel": 200,
+      "h": "007bf58d",
+      "zh": "芝麻开门咒……"
+    },
+    {
+      "code": "gml_Object_Dun_ClosedDoor_DemonOutside_Step_0",
+      "rel": 272,
+      "h": "0d28df86",
+      "zh": "一道诡异的钥匙孔散发着不祥气息。"
+    },
+    {
+      "code": "gml_Object_Dun_ClosedDoor_Keyhole_Step_0",
+      "rel": 292,
+      "h": "9f512f57",
+      "zh": "哦，一处隐秘所在……"
+    },
+    {
+      "code": "gml_Object_Dun_ClosedDoor_Keyhole_Step_0",
+      "rel": 364,
+      "h": "441ac628",
+      "zh": "嗯……一个诡异湿冷的孔洞？"
+    },
+    {
+      "code": "gml_Object_Dun_MancerKey_Collision_Hero",
+      "rel": 328,
+      "h": "60dfb9bc",
+      "zh": "恶魔领主的大门再也无法阻拦我了！"
+    },
+    {
+      "code": "gml_Object_Dun_Relic_Obtain_Step_0",
+      "rel": 576,
+      "h": "121cc911",
+      "zh": "恶魔领主的巢穴正等待着我……"
+    },
+    {
+      "code": "gml_Object_Dun_Relic_Obtain_Step_0",
+      "rel": 616,
+      "h": "b5861981",
+      "zh": "我必须找到通往恶魔领主巢穴的钥匙……"
+    },
+    {
+      "code": "gml_Object_DunIntro_Text_Create_0",
+      "rel": 164,
+      "h": "13dea679",
+      "zh": "穿越这座受诅咒的迷宫巢穴，"
+    },
+    {
+      "code": "gml_Object_DunIntro_Text_Create_0",
+      "rel": 256,
+      "h": "304f2787",
+      "zh": "去拯救那备受折磨的堕落贵族之魂。"
+    },
+    {
+      "code": "gml_Object_DunIntro_Text_Create_0",
+      "rel": 348,
+      "h": "c5669fa2",
+      "zh": "但务必当心，你的前路已被世间"
+    },
+    {
+      "code": "gml_Object_DunIntro_Text_Create_0",
+      "rel": 440,
+      "h": "f1603206",
+      "zh": "最污秽阴毒的邪恶力量层层阻挠。"
+    },
+    {
+      "code": "gml_Object_HedInside_Con_Alarm_7",
+      "rel": 868,
+      "h": "9ce90a2b",
+      "zh": "我曾惨遭遗弃……如今却重获新生？"
+    },
+    {
+      "code": "gml_Object_Hero_Zom_TipAxe_Draw_0",
+      "rel": 60,
+      "h": "43d7999d",
+      "zh": "提示：按住攻击键可自动射击最近的敌人"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 164,
+      "h": "b8a336fb",
+      "zh": "深入炼狱的恶徒炼金场，"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 280,
+      "h": "45f71787",
+      "zh": "追猎那阴险狠毒的大巫妖术师。"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 320,
+      "h": "d7f3c4f2",
+      "zh": "寻觅那罪孽深重的恶魔冥界领主。"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 412,
+      "h": "41fb40db",
+      "zh": "涤净眼前被诅咒的邪恶污秽，"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 528,
+      "h": "549f7f56",
+      "zh": "令这群恶毒势力就此式微。"
+    },
+    {
+      "code": "gml_Object_HnIntro_Text_Create_0",
+      "rel": 568,
+      "h": "43a684dc",
+      "zh": "让天堂之上的和平永保圣洁。"
+    },
+    {
+      "code": "gml_Object_HnSc_HighScoreTip_Draw_0",
+      "rel": 136,
+      "h": "8c31e6e7",
+      "zh": "本地"
+    },
+    {
+      "code": "gml_Object_HnSc_HighScoreTip_Draw_0",
+      "rel": 288,
+      "h": "8e24f42b",
+      "zh": "最高分"
+    },
+    {
+      "code": "gml_Object_HnSc_HighScoreTip_Draw_0",
+      "rel": 792,
+      "h": "ec49917d",
+      "zh": "在线最高分！第"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Score_Draw_0",
+      "rel": 252,
+      "h": "9689a814",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Score_Draw_0",
+      "rel": 440,
+      "h": "91ab197b",
+      "zh": "用时："
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 12,
+      "h": "6a9fac33",
+      "zh": "恭喜通关！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 88,
+      "h": "fb6cdbdb",
+      "zh": "你已斩杀阴险狠毒的大巫妖术师。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 116,
+      "h": "0a97020d",
+      "zh": "亵渎神明的罪魂大军为之锐减。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 144,
+      "h": "442b73a4",
+      "zh": "但地狱想必很快又会再次满溢……"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 212,
+      "h": "ae976528",
+      "zh": "你已斩杀罪孽深重的恶魔冥界领主。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 240,
+      "h": "d76853ce",
+      "zh": "一股穷凶极恶的邪力已被彻底净化。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 268,
+      "h": "c73b79bd",
+      "zh": "人间暂得安宁……但又能持续多久呢？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 336,
+      "h": "2280e1c8",
+      "zh": "你成功救赎了这具堕落贵族的残骸。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 364,
+      "h": "1c0957ab",
+      "zh": "你的英勇之魂将永沐圣恩，长存不灭。"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 392,
+      "h": "a0472608",
+      "zh": "天界与人间重归安泰……至少此刻如此……"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 472,
+      "h": "d4ac8f86",
+      "zh": "惊魂大吉！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 532,
+      "h": "2cf4fc96",
+      "zh": "为什么墓地总是这么吵闹？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 548,
+      "h": "22fe5b49",
+      "zh": "因为到处都是“咳（棺）声”不断！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 588,
+      "h": "6bf2d7aa",
+      "zh": "为什么小骷髅没去参加舞会？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 604,
+      "h": "6af5a1f5",
+      "zh": "因为他根本“没身（人）”作伴！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 644,
+      "h": "b451f2b6",
+      "zh": "幽灵最不需要家里哪种房间？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 660,
+      "h": "3bbcf2fc",
+      "zh": "客厅（活人起居室）！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 700,
+      "h": "4e35b593",
+      "zh": "吸血鬼最喜欢吃什么水果？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 716,
+      "h": "c1cc7cb4",
+      "zh": "油（咬脖）桃！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 756,
+      "h": "d66fdcc8",
+      "zh": "怎么让女巫（Witch）浑身发痒（Itch）？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 772,
+      "h": "8ebac433",
+      "zh": "把她名字开头的 W 拿掉就行！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 812,
+      "h": "4ad970cc",
+      "zh": "为什么幽灵最不擅长撒谎？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 828,
+      "h": "35d705c1",
+      "zh": "因为你一眼就能把他们看穿！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 868,
+      "h": "37e52305",
+      "zh": "怎么逗小骷髅开心大笑？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 884,
+      "h": "c1393b69",
+      "zh": "挠挠他的麻筋笑骨！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 924,
+      "h": "afcd2caa",
+      "zh": "木乃伊最喜欢听什么音乐？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 940,
+      "h": "297834c5",
+      "zh": "绷带“说唱（缠绕）”乐！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 980,
+      "h": "e82d161e",
+      "zh": "哪种怪物最爱跳舞？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 996,
+      "h": "ad7cb4d2",
+      "zh": "摇摆舞（夜魔）先生！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1036,
+      "h": "a1bf0225",
+      "zh": "幽灵最喜欢的甜点是什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1052,
+      "h": "4b1a05a9",
+      "zh": "“呜哇”蓝莓派！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1092,
+      "h": "6fff96fa",
+      "zh": "小幽灵为什么要去酒吧？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1108,
+      "h": "d3bc9292",
+      "zh": "去买“呜哇”烈酒！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1148,
+      "h": "47e1671d",
+      "zh": "小骷髅晚饭吃了什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1164,
+      "h": "3cecf62e",
+      "zh": "一块烤肋排！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1204,
+      "h": "81aa1fe2",
+      "zh": "地狱恶徒是怎么占卜未来的？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1220,
+      "h": "d05fdeb3",
+      "zh": "他们看“惊悚”星座运势！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1260,
+      "h": "a7093bcf",
+      "zh": "吸血鬼最害怕什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1276,
+      "h": "46994229",
+      "zh": "蛀牙！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1316,
+      "h": "8e17bebc",
+      "zh": "小骷髅开饭前都会说什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1332,
+      "h": "705622eb",
+      "zh": "祝你“骨”口大开！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1352,
+      "h": "9d1e0386",
+      "zh": "等等……刚才那是颗南瓜星球吗？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1368,
+      "h": "a635be2d",
+      "zh": "这到底都发生了些什么啊？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1440,
+      "h": "c426171f",
+      "zh": "圣诞大吉！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1500,
+      "h": "48ce19e3",
+      "zh": "为什么圣诞老人要有三个花园？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1516,
+      "h": "06c265b4",
+      "zh": "好让他挥起“锄、锄、锄（Ho Ho Ho）”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1556,
+      "h": "2b54c349",
+      "zh": "为什么圣诞老人的精灵助手去看医生了？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1572,
+      "h": "5b27db50",
+      "zh": "因为他患上了“低精灵自尊症”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1612,
+      "h": "c1ab7f8a",
+      "zh": "圣诞老人平时骑什么摩托车？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1628,
+      "h": "d85f7b94",
+      "zh": "冬青哈雷·戴维森！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1668,
+      "h": "c57abfe3",
+      "zh": "什么是最棒的圣诞礼物？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1684,
+      "h": "0529efbe",
+      "zh": "一面破鼓——因为“无可匹敌（敲不响）”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1724,
+      "h": "02467595",
+      "zh": "圣诞老人最喜欢的歌手是谁？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1740,
+      "h": "2da93a00",
+      "zh": "精灵猫王！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1780,
+      "h": "096ac5b4",
+      "zh": "什么东西会发出“哦哦哦”的声音？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1796,
+      "h": "e6cfb81f",
+      "zh": "倒着走路的圣诞老人！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1836,
+      "h": "4b213e4d",
+      "zh": "为什么火鸡加入了乐队？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1852,
+      "h": "cf434f35",
+      "zh": "因为它自带一对“鼓槌（鸡腿）”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1892,
+      "h": "f6b34ddf",
+      "zh": "雪人头上都戴什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1908,
+      "h": "1a5887da",
+      "zh": "冰帽（冰盖）！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1948,
+      "h": "bfca88ce",
+      "zh": "雪人平时怎么出门代步？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 1964,
+      "h": "503ca2af",
+      "zh": "骑一辆“冰柱自行车”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2004,
+      "h": "71b95085",
+      "zh": "年迈的雪人该叫什么？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2020,
+      "h": "474b5237",
+      "zh": "一滩水！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2060,
+      "h": "2e7ddaed",
+      "zh": "谁负责给小宠物们派发圣诞礼物？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2076,
+      "h": "c1e81a40",
+      "zh": "圣诞老爪！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2116,
+      "h": "09a4d61d",
+      "zh": "为什么圣诞树不会织毛衣？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2132,
+      "h": "65626ec9",
+      "zh": "因为它们老是掉针（松针）！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2172,
+      "h": "fc21385c",
+      "zh": "什么东西会发出“呵呵呵、咚！”的声音？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2188,
+      "h": "cb7e8281",
+      "zh": "笑掉脑袋的圣诞老人！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2228,
+      "h": "cf293345",
+      "zh": "圣诞老人最喜欢听什么音乐？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2244,
+      "h": "16afd70e",
+      "zh": "包装纸“说唱”乐！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2284,
+      "h": "4ffb1cde",
+      "zh": "为什么圣诞老人空手道这么厉害？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2300,
+      "h": "28f7a03a",
+      "zh": "因为他系着一条黑带！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2340,
+      "h": "8ab0300f",
+      "zh": "圣诞老人娶了谁当妻子？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2356,
+      "h": "e03f8f2b",
+      "zh": "玛丽·圣诞（圣诞快乐）！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2396,
+      "h": "f331e600",
+      "zh": "驯鹿鲁道夫上过学吗？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2412,
+      "h": "db9c1b36",
+      "zh": "没上过，他是“精灵自学成才”！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2432,
+      "h": "bcf67f0d",
+      "zh": "等等……刚才那是颗冰冻星球吗？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Congrats_Create_0",
+      "rel": 2448,
+      "h": "a635be2d",
+      "zh": "这到底都发生了些什么啊？"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 12,
+      "h": "71f10eb0",
+      "zh": "游戏结束"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 40,
+      "h": "e1cdd154",
+      "zh": "你的灵魂将永陷炼狱，受尽折磨……"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 116,
+      "h": "c758dd2a",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 176,
+      "h": "ae366f54",
+      "zh": "用时："
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 216,
+      "h": "32752dd3",
+      "zh": "阵亡于："
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 320,
+      "h": "c42799e8",
+      "zh": "首领 "
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 372,
+      "h": "fa33951b",
+      "zh": "关卡 "
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 560,
+      "h": "dceb4496",
+      "zh": "中计啦！"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Create_0",
+      "rel": 576,
+      "h": "509144c5",
+      "zh": "你的灵魂将永远归南瓜王所有……"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Draw_0",
+      "rel": 4200,
+      "h": "b9efc3dc",
+      "zh": "再来一局"
+    },
+    {
+      "code": "gml_Object_HnSc_Text_Dead_Draw_0",
+      "rel": 4244,
+      "h": "8577da2e",
+      "zh": "退出"
+    },
+    {
+      "code": "gml_Object_Init_Create_0",
+      "rel": 12,
+      "h": "64e0eecd",
+      "zh": "v9.3  汉化：DragonRSTER"
+    },
+    {
+      "code": "gml_Object_Init_Create_0",
+      "rel": 44,
+      "h": "61a08cca",
+      "zh": "警告：开发者模式已开启！！！"
+    },
+    {
+      "code": "gml_Object_Init_Create_0",
+      "rel": 72,
+      "h": "aec59e2d",
+      "zh": "骷髅圣徒 - Skelly Selest"
+    },
+    {
+      "code": "gml_Object_Mancer_Die_Alarm_5",
+      "rel": 492,
+      "h": "ef4f9181",
+      "zh": "自由……自由终于拥抱我了吗？"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Create_0",
+      "rel": 36,
+      "h": "07aa601e",
+      "zh": "对手："
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Create_0",
+      "rel": 132,
+      "h": "7ff0c352",
+      "zh": "敌方手牌："
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Create_0",
+      "rel": 228,
+      "h": "fafd30cb",
+      "zh": "棋盘陷阱："
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Create_0",
+      "rel": 348,
+      "h": "a793ab8f",
+      "zh": "对局选项"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 144,
+      "h": "4a9c2038",
+      "zh": "简单骷髅"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 196,
+      "h": "b8b2973b",
+      "zh": "困难恶魔"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 228,
+      "h": "8101a50a",
+      "zh": "本地双人"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 320,
+      "h": "2348f998",
+      "zh": "明牌"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 352,
+      "h": "e564b408",
+      "zh": "暗牌"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 444,
+      "h": "b4dc66dd",
+      "zh": "关闭"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_Options_Alarm_1",
+      "rel": 476,
+      "h": "b8d31e85",
+      "zh": "开启"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_SubMenu_Create_0",
+      "rel": 36,
+      "h": "1e09614a",
+      "zh": "开始对局"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_SubMenu_Create_0",
+      "rel": 96,
+      "h": "fe30030e",
+      "zh": "规则教学"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_SubMenu_Create_0",
+      "rel": 156,
+      "h": "a793ab8f",
+      "zh": "对局选项"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_SubMenu_Create_0",
+      "rel": 216,
+      "h": "c767e07b",
+      "zh": "你的卡牌"
+    },
+    {
+      "code": "gml_Object_Mn_Cards_SubMenu_Create_0",
+      "rel": 300,
+      "h": "65ee6c3d",
+      "zh": "狂热卡牌"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 24,
+      "h": "11c95a84",
+      "zh": "魔导图鉴"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 40,
+      "h": "36423e8d",
+      "zh": "汇集分数、统计数据与其他秘术知识！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 112,
+      "h": "2d3abd3a",
+      "zh": "搜寻并净化被施法的大巫妖术师！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 184,
+      "h": "2e393151",
+      "zh": "探寻并涤净令人畏惧的恶魔冥界领主！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 256,
+      "h": "ca6b322b",
+      "zh": "在狂热欢呼的人群中享受无尽乱斗！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 328,
+      "h": "00336503",
+      "zh": "从毁灭迷宫中救赎一颗堕落之魂！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 400,
+      "h": "75bcaac1",
+      "zh": "接连净化数之不尽的邪恶怪物！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 472,
+      "h": "09cba12c",
+      "zh": "通过严苛的净化挑战寻求最终赦免！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 544,
+      "h": "103985f8",
+      "zh": "一场轻松有趣的策略卡牌小游戏！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 664,
+      "h": "8b7bbfa3",
+      "zh": "击败一名大巫妖术师，证明你的实力！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 708,
+      "h": "372437a5",
+      "zh": "击败大巫妖术师与恶魔领主即可解锁！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 752,
+      "h": "f9a528cb",
+      "zh": "在猎杀、斗技场与地牢均达成 2222+ 分！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 796,
+      "h": "c0a8d5d4",
+      "zh": "收集 5 张狂热卡牌即可解锁！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Alarm_1",
+      "rel": 840,
+      "h": "f5dc5945",
+      "zh": "击败所有形态的首领，献祭你的灵魂！"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Draw_0",
+      "rel": 2016,
+      "h": "6a86dd61",
+      "zh": "排行榜"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Draw_0",
+      "rel": 2108,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_Mn_GameType_Con_Draw_0",
+      "rel": 2176,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 828,
+      "h": "6a0c9ec2",
+      "zh": "随机帽子"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 848,
+      "h": "a424e33d",
+      "zh": "未解锁"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 912,
+      "h": "a424e33d",
+      "zh": "未解锁"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 3976,
+      "h": "c47fbc5d",
+      "zh": "佩戴"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 4016,
+      "h": "7c77e90a",
+      "zh": "摘下"
+    },
+    {
+      "code": "gml_Object_Mn_VesselHats_Draw_0",
+      "rel": 4108,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 40,
+      "h": "ef9ec96a",
+      "zh": "随机天命"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 68,
+      "h": "82030fe9",
+      "zh": "让全知全能的神明为你裁定"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 96,
+      "h": "4e6f986c",
+      "zh": "这位骷髅容器变幻莫测的命运。"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 200,
+      "h": "9a903832",
+      "zh": "从大巫妖术师的巫术魔掌中，"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 228,
+      "h": "3d25aecf",
+      "zh": "解救一名顶着蜡烛的衰朽骷髅！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 292,
+      "h": "ce6e20ff",
+      "zh": "在毁灭迷宫的深处，探索那座"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 320,
+      "h": "07bcf440",
+      "zh": "隐秘的折磨密室！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 384,
+      "h": "c69a3503",
+      "zh": "你敢踏入那颗骇人的厄兆巨颅吗？"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 412,
+      "h": "90379de5",
+      "zh": "一名饱受罪孽折磨的哀魂正困于其中！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 476,
+      "h": "9b218eee",
+      "zh": "集齐四块古骸遗骨，唤醒沉睡已久的"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 504,
+      "h": "379c6939",
+      "zh": "远古尊贵容器重燃圣火！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 568,
+      "h": "2b8dd0c1",
+      "zh": "在策略卡牌的对决之中，捕获并"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 596,
+      "h": "b578eace",
+      "zh": "赢得那颗纯真年幼的天使之魂！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 660,
+      "h": "ca88309f",
+      "zh": "在恶意赐予之地的巨手祭坛前，"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 688,
+      "h": "798fc59e",
+      "zh": "归还两件受诅咒的混沌遗物。"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 752,
+      "h": "e140e039",
+      "zh": "击败受膏的幽灵死灵主教之魂，"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 780,
+      "h": "1c9094d2",
+      "zh": "由此释放掌控死亡的唤墓者。"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 844,
+      "h": "1d91dfa7",
+      "zh": "当至少解封两名锁定容器后，"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Alarm_1",
+      "rel": 872,
+      "h": "535abab4",
+      "zh": "全知神明指引之路便将显现！"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Draw_0",
+      "rel": 468,
+      "h": "9f236991",
+      "zh": "· …… 选择你的蒙福容器 …… ·"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Draw_0",
+      "rel": 1748,
+      "h": "cae6c4aa",
+      "zh": "精美帽子"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Draw_0",
+      "rel": 1840,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_Mn_VesselType_Con_Draw_0",
+      "rel": 1908,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 36,
+      "h": "124c1962",
+      "zh": "继续游戏"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 352,
+      "h": "befbc781",
+      "zh": "返回试炼列表"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 392,
+      "h": "051252b3",
+      "zh": "快速重开"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 488,
+      "h": "34cffa8c",
+      "zh": "魔导图鉴"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 584,
+      "h": "cde0fb0d",
+      "zh": "游戏设置"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 680,
+      "h": "9e74b173",
+      "zh": "返回主菜单"
+    },
+    {
+      "code": "gml_Object_MnEsc_Menu_Create_0",
+      "rel": 800,
+      "h": "f22e1d68",
+      "zh": "暂停菜单"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Create_0",
+      "rel": 36,
+      "h": "7e1587ff",
+      "zh": "主音量："
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Create_0",
+      "rel": 108,
+      "h": "544802ee",
+      "zh": "统一调节所有声音音量"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Create_0",
+      "rel": 168,
+      "h": "d6d5c98c",
+      "zh": "音乐音量："
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Create_0",
+      "rel": 264,
+      "h": "a573fad0",
+      "zh": "音效音量："
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Create_0",
+      "rel": 384,
+      "h": "6ed8919c",
+      "zh": "音频设置"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 144,
+      "h": "b4dc66dd",
+      "zh": "静音"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 196,
+      "h": "9313247b",
+      "zh": "最大音量"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 340,
+      "h": "b4dc66dd",
+      "zh": "静音"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 392,
+      "h": "9313247b",
+      "zh": "最大音量"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 536,
+      "h": "b4dc66dd",
+      "zh": "静音"
+    },
+    {
+      "code": "gml_Object_MnStt_Audio_Alarm_1",
+      "rel": 588,
+      "h": "9313247b",
+      "zh": "最大音量"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 836,
+      "h": "eb9536d3",
+      "zh": "请按下新的【"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 880,
+      "h": "4cd548f3",
+      "zh": "攻击"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 932,
+      "h": "370b1416",
+      "zh": "射击"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 984,
+      "h": "8c3ea2ea",
+      "zh": "冲刺"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1036,
+      "h": "4a6ee022",
+      "zh": "状态界面"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1088,
+      "h": "279dd851",
+      "zh": "暂停菜单"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1140,
+      "h": "905b4997",
+      "zh": "攻击（备选）"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1192,
+      "h": "77aa2dd5",
+      "zh": "射击（备选）"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1244,
+      "h": "fc15f346",
+      "zh": "冲刺（备选）"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_New_Draw_0",
+      "rel": 1272,
+      "h": "57b468f9",
+      "zh": "】按键！"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 36,
+      "h": "63d160f5",
+      "zh": "攻击："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 96,
+      "h": "04451d2f",
+      "zh": "射击："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 156,
+      "h": "6c38594e",
+      "zh": "冲刺："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 216,
+      "h": "1f9801a2",
+      "zh": "状态界面："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 276,
+      "h": "9f3b6e46",
+      "zh": "暂停菜单："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 336,
+      "h": "c5994880",
+      "zh": "攻击（备选）："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 396,
+      "h": "63455e7b",
+      "zh": "射击（备选）："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 456,
+      "h": "e99279ff",
+      "zh": "冲刺（备选）："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeButtons_Create_0",
+      "rel": 540,
+      "h": "54dba807",
+      "zh": "手柄按键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 836,
+      "h": "eb9536d3",
+      "zh": "请按下新的【"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 880,
+      "h": "55490a4b",
+      "zh": "上移"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 932,
+      "h": "b86d11af",
+      "zh": "下移"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 984,
+      "h": "58eb9032",
+      "zh": "左移"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1036,
+      "h": "883361d5",
+      "zh": "右移"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1088,
+      "h": "4cd548f3",
+      "zh": "攻击"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1140,
+      "h": "370b1416",
+      "zh": "射击"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1192,
+      "h": "8c3ea2ea",
+      "zh": "冲刺"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1244,
+      "h": "4a6ee022",
+      "zh": "状态界面"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1296,
+      "h": "279dd851",
+      "zh": "暂停菜单"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_New_Draw_0",
+      "rel": 1324,
+      "h": "32409160",
+      "zh": "】键！"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 36,
+      "h": "dd5eca1b",
+      "zh": "上移："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 96,
+      "h": "39cbe62d",
+      "zh": "下移："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 156,
+      "h": "830e8bce",
+      "zh": "左移："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 216,
+      "h": "aad351ae",
+      "zh": "右移："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 276,
+      "h": "63d160f5",
+      "zh": "攻击："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 336,
+      "h": "04451d2f",
+      "zh": "射击："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 396,
+      "h": "6c38594e",
+      "zh": "冲刺："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 456,
+      "h": "1f9801a2",
+      "zh": "状态界面："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 516,
+      "h": "9f3b6e46",
+      "zh": "暂停菜单："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeKeys_Create_0",
+      "rel": 600,
+      "h": "91f060a9",
+      "zh": "键盘按键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Create_0",
+      "rel": 36,
+      "h": "7fdcc06d",
+      "zh": "确认键："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Create_0",
+      "rel": 132,
+      "h": "f3aa834e",
+      "zh": "返回键："
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Create_0",
+      "rel": 252,
+      "h": "39899100",
+      "zh": "菜单按键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 124,
+      "h": "4cd548f3",
+      "zh": "攻击键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 176,
+      "h": "370b1416",
+      "zh": "射击键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 228,
+      "h": "8c3ea2ea",
+      "zh": "冲刺键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 300,
+      "h": "4cd548f3",
+      "zh": "攻击键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 352,
+      "h": "370b1416",
+      "zh": "射击键"
+    },
+    {
+      "code": "gml_Object_MnStt_ChangeMenu_Alarm_1",
+      "rel": 404,
+      "h": "8c3ea2ea",
+      "zh": "冲刺键"
+    },
+    {
+      "code": "gml_Object_MnStt_Controls_Create_0",
+      "rel": 36,
+      "h": "91f060a9",
+      "zh": "键盘按键"
+    },
+    {
+      "code": "gml_Object_MnStt_Controls_Create_0",
+      "rel": 96,
+      "h": "54dba807",
+      "zh": "手柄按键"
+    },
+    {
+      "code": "gml_Object_MnStt_Controls_Create_0",
+      "rel": 156,
+      "h": "9045d6f0",
+      "zh": "菜单按键"
+    },
+    {
+      "code": "gml_Object_MnStt_Controls_Create_0",
+      "rel": 240,
+      "h": "1e2135d1",
+      "zh": "按键控制"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 824,
+      "h": "be379a30",
+      "zh": "制作人员 · 汉化：DragonRSTER"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 1032,
+      "h": "69fbb560",
+      "zh": "游戏作者："
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 1268,
+      "h": "635a896a",
+      "zh": "开发引擎："
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 1504,
+      "h": "92620681",
+      "zh": "音乐来源："
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 1692,
+      "h": "6201111b",
+      "zh": "与"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 1900,
+      "h": "f95fe1d0",
+      "zh": "音效来源："
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 2088,
+      "h": "6201111b",
+      "zh": "与"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 2304,
+      "h": "15f9f8e9",
+      "zh": "特别感谢"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 2408,
+      "h": "a0d4a673",
+      "zh": "诸位"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 2492,
+      "h": "4182254b",
+      "zh": "的游玩！"
+    },
+    {
+      "code": "gml_Object_MnStt_Credits_Draw_0",
+      "rel": 2604,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Create_0",
+      "rel": 36,
+      "h": "c2e6b2d2",
+      "zh": "是的，我想从头体验这款游戏！"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Create_0",
+      "rel": 96,
+      "h": "5f76f8a2",
+      "zh": "仅重置我的设置（如按键配置）。"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Create_0",
+      "rel": 156,
+      "h": "2d8ca30f",
+      "zh": "等等，还是算了吧！"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Draw_0",
+      "rel": 976,
+      "h": "cb9e3e2e",
+      "zh": "清除存档"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Draw_0",
+      "rel": 1080,
+      "h": "0b6e9f47",
+      "zh": "你确定要删除你的游戏存档吗？"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Draw_0",
+      "rel": 1152,
+      "h": "1ead7311",
+      "zh": "这将重置你的所有游戏进度！"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Draw_0",
+      "rel": 1868,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_MnStt_DeleteSave_Draw_0",
+      "rel": 1928,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 36,
+      "h": "0cab1c96",
+      "zh": "画面设置"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 96,
+      "h": "6ed8919c",
+      "zh": "音频设置"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 156,
+      "h": "1e2135d1",
+      "zh": "按键控制"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 216,
+      "h": "9a36f800",
+      "zh": "存档管理"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 276,
+      "h": "be379a30",
+      "zh": "制作人员"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Create_0",
+      "rel": 360,
+      "h": "cde0fb0d",
+      "zh": "游戏设置"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Draw_0",
+      "rel": 1928,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Draw_0",
+      "rel": 1984,
+      "h": "12ea12ea",
+      "zh": "切换"
+    },
+    {
+      "code": "gml_Object_MnStt_Main_Draw_0",
+      "rel": 2080,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 36,
+      "h": "c9c01629",
+      "zh": "显示模式："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 132,
+      "h": "6996ea35",
+      "zh": "分辨率："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 228,
+      "h": "6f25c71e",
+      "zh": "垂直同步："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 300,
+      "h": "5b0158dd",
+      "zh": "有助于缓解画面撕裂"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 360,
+      "h": "03c51dbd",
+      "zh": "CRT滤镜："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 432,
+      "h": "d422d8da",
+      "zh": "咱们这就复古起来了？"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 492,
+      "h": "fa9bd22a",
+      "zh": "按键图标："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 588,
+      "h": "7528a4cc",
+      "zh": "节日彩蛋："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Create_0",
+      "rel": 708,
+      "h": "0cab1c96",
+      "zh": "画面设置"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 284,
+      "h": "eff9f08c",
+      "zh": "窗口模式"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 336,
+      "h": "b58ae57c",
+      "zh": "全屏模式"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 388,
+      "h": "4d69f3cd",
+      "zh": "整数缩放全屏"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 440,
+      "h": "f3d41a75",
+      "zh": "无边框窗口"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 732,
+      "h": "b8d31e85",
+      "zh": "开启"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 764,
+      "h": "b4dc66dd",
+      "zh": "关闭"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 856,
+      "h": "cec8478d",
+      "zh": "复古开启"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 888,
+      "h": "b4dc66dd",
+      "zh": "关闭"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 980,
+      "h": "59a2b73a",
+      "zh": "自动检测"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1032,
+      "h": "91f060a9",
+      "zh": "键盘"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1084,
+      "h": "f711da60",
+      "zh": "Xbox手柄"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1136,
+      "h": "501d5acb",
+      "zh": "PS手柄"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1188,
+      "h": "c0a49421",
+      "zh": "任天堂手柄"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1280,
+      "h": "6497e4b3",
+      "zh": "从不开启"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1332,
+      "h": "8cf4415e",
+      "zh": "随现实节日"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1384,
+      "h": "cca0a2a3",
+      "zh": "常驻万圣节"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Alarm_1",
+      "rel": 1436,
+      "h": "8a6ed5b6",
+      "zh": "常驻圣诞节"
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Step_0",
+      "rel": 24,
+      "h": "6996ea35",
+      "zh": "分辨率："
+    },
+    {
+      "code": "gml_Object_MnStt_Video_Step_0",
+      "rel": 100,
+      "h": "ca085f1e",
+      "zh": "缩放倍率："
+    },
+    {
+      "code": "gml_Object_MrSp_Item_Alarm_10",
+      "rel": 440,
+      "h": "e9c7bbdd",
+      "zh": "哈？搞什么鬼玩意儿！？"
+    },
+    {
+      "code": "gml_Object_MrSp_Item_Alarm_10",
+      "rel": 500,
+      "h": "748b2bbb",
+      "zh": "跟你做买卖真痛快！"
+    },
+    {
+      "code": "gml_Object_MrSp_Item_Alarm_10",
+      "rel": 560,
+      "h": "c928c3ec",
+      "zh": "这笔买卖太划算啦，小伙子！"
+    },
+    {
+      "code": "gml_Object_MrSp_Item_Alarm_10",
+      "rel": 620,
+      "h": "421c4c30",
+      "zh": "多谢惠顾这笔公道好买卖！"
+    },
+    {
+      "code": "gml_Object_MrSp_Tree_Right_Alarm_1",
+      "rel": 28,
+      "h": "652c16d3",
+      "zh": "你真是俺最好的主顾……嘿嘿嘶……"
+    },
+    {
+      "code": "gml_Object_MrSp_Tree_Right_Alarm_1",
+      "rel": 68,
+      "h": "95083602",
+      "zh": "买点啥呗……行不行呀？"
+    },
+    {
+      "code": "gml_Object_Necarch_Die_Destroy_0",
+      "rel": 1112,
+      "h": "8b415fa0",
+      "zh": "吾之力虽渐衰……却永生不灭！"
+    },
+    {
+      "code": "gml_Object_PitIntro_Text_Create_0",
+      "rel": 36,
+      "h": "e0143af8",
+      "zh": "……哇哈哈哈哈哈……"
+    },
+    {
+      "code": "gml_Object_PitIntro_Text_Create_0",
+      "rel": 128,
+      "h": "ab720980",
+      "zh": "是哪只炽天使般的游魂，误闯进了本座的"
+    },
+    {
+      "code": "gml_Object_PitIntro_Text_Create_0",
+      "rel": 220,
+      "h": "f073b427",
+      "zh": "永恒折磨伏击斗技场？"
+    },
+    {
+      "code": "gml_Object_PitIntro_Text_Create_0",
+      "rel": 312,
+      "h": "ce5842bf",
+      "zh": "快为了活命拼死厮杀吧，好让我细细品味"
+    },
+    {
+      "code": "gml_Object_PitIntro_Text_Create_0",
+      "rel": 404,
+      "h": "e24bf607",
+      "zh": "你这场血肉横飞的精彩演出！"
+    },
+    {
+      "code": "gml_Object_Rush_Intro_Text_Create_0",
+      "rel": 36,
+      "h": "60c97ac9",
+      "zh": "……可怜的容器啊……"
+    },
+    {
+      "code": "gml_Object_Rush_Intro_Text_Create_0",
+      "rel": 128,
+      "h": "c1be9b5d",
+      "zh": "出身如此卑微弱小的你，竟妄想"
+    },
+    {
+      "code": "gml_Object_Rush_Intro_Text_Create_0",
+      "rel": 220,
+      "h": "b532ee75",
+      "zh": "以至高圣洁的荣光作为奖赏？"
+    },
+    {
+      "code": "gml_Object_Rush_Intro_Text_Create_0",
+      "rel": 312,
+      "h": "36148459",
+      "zh": "哇哈哈哈哈哈……哈哈……可悲的蠢货！！！"
+    },
+    {
+      "code": "gml_Object_Rush_Intro_Text_Create_0",
+      "rel": 404,
+      "h": "b8cf31e7",
+      "zh": "你的灵魂，如今已归我罪孽一族所有……"
+    },
+    {
+      "code": "gml_Object_Rush_Muah_Create_0",
+      "rel": 12,
+      "h": "d72c760d",
+      "zh": "哇哈哈哈……"
+    },
+    {
+      "code": "gml_Object_Rush_Muah_Create_0",
+      "rel": 40,
+      "h": "cbe5c997",
+      "zh": "再来取悦我们一次吧，我的孩子！"
+    },
+    {
+      "code": "gml_Object_Rush_Muah_Create_0",
+      "rel": 52,
+      "h": "a9525741",
+      "zh": "你的灵魂属于我们的无尽折磨！"
+    },
+    {
+      "code": "gml_Object_Rush_Muah_Create_0",
+      "rel": 64,
+      "h": "05ca25b9",
+      "zh": "无尽的苦难正等待着你！"
+    },
+    {
+      "code": "gml_Object_Rush_Muah_Create_0",
+      "rel": 76,
+      "h": "0d5d5f7e",
+      "zh": "你的折磨将永无止境！"
+    },
+    {
+      "code": "gml_Object_StageEntryText_Create_0",
+      "rel": 40,
+      "h": "92e2fa13",
+      "zh": "关卡："
+    },
+    {
+      "code": "gml_Object_StageEntryText_Create_0",
+      "rel": 420,
+      "h": "1710fe55",
+      "zh": "魔王："
+    },
+    {
+      "code": "gml_Object_StageEntryText_Create_0",
+      "rel": 532,
+      "h": "dd2ba017",
+      "zh": "领域："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Create_0",
+      "rel": 140,
+      "h": "565ff266",
+      "zh": "我尚未蒙受过任何圣礼的赐福。"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Alarm_11",
+      "rel": 8,
+      "h": "565ff266",
+      "zh": "我尚未蒙受过任何圣礼的赐福。"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Alarm_11",
+      "rel": 240,
+      "h": "6d185231",
+      "zh": "炽天使战斧"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Alarm_11",
+      "rel": 256,
+      "h": "2cb91e15",
+      "zh": "你手中斩裂妖邪恶魂的神圣战斧。"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Alarm_11",
+      "rel": 324,
+      "h": "91b26619",
+      "zh": "白骨爆裂枪"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Alarm_11",
+      "rel": 340,
+      "h": "ac73fa0a",
+      "zh": "你手中涤荡罪恶之魂的神圣火枪。"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 1276,
+      "h": "323ee383",
+      "zh": "地牢地图"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 2428,
+      "h": "c758dd2a",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 2892,
+      "h": "92e2fa13",
+      "zh": "关卡："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 3072,
+      "h": "c758dd2a",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 3496,
+      "h": "1710fe55",
+      "zh": "魔王："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 3676,
+      "h": "c758dd2a",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 4804,
+      "h": "92e2fa13",
+      "zh": "关卡："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 5188,
+      "h": "c758dd2a",
+      "zh": "分数："
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 5656,
+      "h": "5f3c4f85",
+      "zh": "道具栏"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 5676,
+      "h": "60be9861",
+      "zh": "地图"
+    },
+    {
+      "code": "gml_Object_StatusScreen_Draw_0",
+      "rel": 5980,
+      "h": "e99f7ff1",
+      "zh": "传送"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 96,
+      "h": "5ed9a2d1",
+      "zh": "…… 忏悔试炼完成 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 160,
+      "h": "1006e6ef",
+      "zh": "…… 忏悔的"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 172,
+      "h": "1f5ad2ad",
+      "zh": "…… 祈愿的"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 184,
+      "h": "5b48a45f",
+      "zh": "…… 蒙福的"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 240,
+      "h": "c5cf2834",
+      "zh": "信徒 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 252,
+      "h": "8597fa5d",
+      "zh": "天使 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 264,
+      "h": "2a16d713",
+      "zh": "稚子 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 352,
+      "h": "2c257c68",
+      "zh": "汝之罪愆"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 364,
+      "h": "a7bf0bd6",
+      "zh": "汝之妄念"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 376,
+      "h": "f6cae4f4",
+      "zh": "汝之圣契"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 388,
+      "h": "f6c0da8b",
+      "zh": "汝之孽行"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 444,
+      "h": "46673f49",
+      "zh": "已永获宽恕。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 456,
+      "h": "1558e05f",
+      "zh": "已尽数赦免。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 468,
+      "h": "fcdd4955",
+      "zh": "已归于圣道。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 480,
+      "h": "d89571da",
+      "zh": "已终得解脱。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 576,
+      "h": "77ecc4a6",
+      "zh": "愿永恒圣光"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 588,
+      "h": "ff8f93e9",
+      "zh": "愿苍穹启明星"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 600,
+      "h": "164d403d",
+      "zh": "愿至明圣焰"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 612,
+      "h": "24e01e8a",
+      "zh": "愿天界恩泽"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 624,
+      "h": "03a6e29c",
+      "zh": "愿神圣光辉"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 680,
+      "h": "a2e81a8d",
+      "zh": "重燃我等希望之礼。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 692,
+      "h": "4f25c100",
+      "zh": "指引我等前行之路。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 704,
+      "h": "adb4ad9a",
+      "zh": "欢欣我等虔信之心。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 716,
+      "h": "e2efdd85",
+      "zh": "唤我等醒于幽暗之中。"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 820,
+      "h": "00a98659",
+      "zh": "…… 唯愿汝虔诚祈祷 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 832,
+      "h": "3bd2ffa8",
+      "zh": "…… 阿门 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 844,
+      "h": "2d2f2fba",
+      "zh": "…… 从此不再受苦 ……"
+    },
+    {
+      "code": "gml_Object_Trial_Complete_Create_0",
+      "rel": 856,
+      "h": "a5d5450b",
+      "zh": "…… 安息归去吧 ……"
+    },
+    {
+      "code": "gml_Object_Tt_HolidayFun_Draw_0",
+      "rel": 16,
+      "h": "79b53647",
+      "zh": "万圣节快乐！"
+    },
+    {
+      "code": "gml_Object_Tt_HolidayFun_Draw_0",
+      "rel": 32,
+      "h": "3e0d7ece",
+      "zh": "呜哇！！别被吓破胆啦，小骷髅！"
+    },
+    {
+      "code": "gml_Object_Tt_HolidayFun_Draw_0",
+      "rel": 116,
+      "h": "4df616de",
+      "zh": "圣诞快乐！"
+    },
+    {
+      "code": "gml_Object_Tt_HolidayFun_Draw_0",
+      "rel": 132,
+      "h": "28ecb15c",
+      "zh": "你今年是个调皮的小骷髅吗？"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Create_0",
+      "rel": 60,
+      "h": "aba4cc9b",
+      "zh": "开始游戏"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Create_0",
+      "rel": 120,
+      "h": "fe30030e",
+      "zh": "教学关卡"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Create_0",
+      "rel": 180,
+      "h": "cde0fb0d",
+      "zh": "游戏设置"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Create_0",
+      "rel": 240,
+      "h": "8577da2e",
+      "zh": "退出游戏"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Draw_0",
+      "rel": 1272,
+      "h": "3f267c2a",
+      "zh": "确认"
+    },
+    {
+      "code": "gml_Object_Tt_Menu_Draw_0",
+      "rel": 1316,
+      "h": "3c482346",
+      "zh": "返回"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 324,
+      "h": "75a288c0",
+      "zh": "上移"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 396,
+      "h": "908aec45",
+      "zh": "下移"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 468,
+      "h": "360f8403",
+      "zh": "左移"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 540,
+      "h": "27042f4e",
+      "zh": "右移"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 1032,
+      "h": "af9d2c92",
+      "zh": "冲刺"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 1556,
+      "h": "02aaf196",
+      "zh": "挥斧"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 2052,
+      "h": "02aaf196",
+      "zh": "挥斧"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 2440,
+      "h": "bd9b8d8e",
+      "zh": "射击"
+    },
+    {
+      "code": "gml_Object_Tut_Con_Step_0",
+      "rel": 3216,
+      "h": "073c1634",
+      "zh": "状态"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 32,
+      "h": "331af349",
+      "zh": "啊哈哈哈……哎哟我的天呐！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 84,
+      "h": "892cd1a4",
+      "zh": "你这瘦小又可怜的细腿守卫者……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 136,
+      "h": "45ac4cdb",
+      "zh": "竟敢闯进这地狱深处……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 188,
+      "h": "787c68eb",
+      "zh": "连半件兵器都没带吗！？"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 240,
+      "h": "a58fdc64",
+      "zh": "啊……哈哈哈！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 344,
+      "h": "e7a7e8da",
+      "zh": "我承认……我佩服你的勇气。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 396,
+      "h": "c8aa0ff2",
+      "zh": "就由我来传授你几招入门教程吧……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 448,
+      "h": "6dab3b31",
+      "zh": "好让我痛痛快快嘲笑你一番！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 500,
+      "h": "a23419e2",
+      "zh": "嘿嘿嘿嘿……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 552,
+      "h": "83e3adb3",
+      "zh": "首先……容我冒昧问一句……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 604,
+      "h": "5f093bb0",
+      "zh": "你还能使唤得动自己的双腿吗？"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 656,
+      "h": "2d99511d",
+      "zh": "看来我小瞧你了！那么接下来……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 708,
+      "h": "99448dd7",
+      "zh": "冲刺可是用来火速逃命的绝技！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 760,
+      "h": "570fdde2",
+      "zh": "学得挺快嘛，小家伙！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 812,
+      "h": "f37714b1",
+      "zh": "来看看你怎么耍这把战斧吧！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 864,
+      "h": "cb40efe6",
+      "zh": "嘿嘿……挥起来还挺带风的！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 916,
+      "h": "ca21c0fb",
+      "zh": "你可以朝任意方向挥斧劈砍。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 968,
+      "h": "9ef2e7dc",
+      "zh": "来吧小鬼，亮出你的本事给我看看！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1020,
+      "h": "89e39b99",
+      "zh": "真是精彩绝伦的劈砍技艺！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1072,
+      "h": "fce03129",
+      "zh": "接下来拿着这把火枪可要小心了！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1124,
+      "h": "5889a737",
+      "zh": "你的弹药数显示在屏幕左上角……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1176,
+      "h": "4dd79d41",
+      "zh": "可以通过击杀敌人来补充弹药……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1228,
+      "h": "69a44b4e",
+      "zh": "但只有用战斧击杀才能回复弹药哦！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1280,
+      "h": "72d50715",
+      "zh": "你的弹药上限只有五发。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1332,
+      "h": "de63e349",
+      "zh": "你可以在冒险中找到道具提升上限。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1384,
+      "h": "16401464",
+      "zh": "获得的道具随时都可以打开查看！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1436,
+      "h": "71fb3e00",
+      "zh": "还有些道具拥有匪夷所思的奇特效果！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1488,
+      "h": "9dc269ab",
+      "zh": "你的当前分数显示在屏幕右下角。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1540,
+      "h": "8c350ef7",
+      "zh": "击杀敌人会提升分数倍率……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1592,
+      "h": "eb892a9a",
+      "zh": "但倍率会随时间推移慢慢下降。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1644,
+      "h": "be455eea",
+      "zh": "想要刷出高分，就必须以最快速度连杀！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1696,
+      "h": "9d23f147",
+      "zh": "那么咱们再来试一次吧……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1748,
+      "h": "43d02187",
+      "zh": "把你刚才学到的本事全使出来！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1800,
+      "h": "d5673cc5",
+      "zh": "简直妙不可言！嘿嘿嘿……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1852,
+      "h": "3ad48790",
+      "zh": "看来你也没那么可怜嘛。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1904,
+      "h": "827045d6",
+      "zh": "对了，你的生命值也在屏幕左上角！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 1956,
+      "h": "320ac274",
+      "zh": "现在你已经掌握所有必备技巧了。"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 2008,
+      "h": "1efaa766",
+      "zh": "当然，前路肯定还有不少惊喜等着你……"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 2060,
+      "h": "ae9acfb0",
+      "zh": "不过，亲自探索本就是旅途的一部分！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 2112,
+      "h": "c1c1a454",
+      "zh": "现在出发吧……给地狱一点颜色瞧瞧！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 2164,
+      "h": "7e5f3849",
+      "zh": "我建议你先试试「巫妖猎杀」模式！"
+    },
+    {
+      "code": "gml_Object_Tut_Dialogue_Alarm_0",
+      "rel": 2216,
+      "h": "a58fdc64",
+      "zh": "啊……哈哈哈！"
+    },
+    {
+      "code": "gml_Object_UnlockTip_Draw_0",
+      "rel": 392,
+      "h": "1ad73b27",
+      "zh": "你赢得了"
+    },
+    {
+      "code": "gml_Object_UnlockTip_Draw_0",
+      "rel": 680,
+      "h": "5c307c07",
+      "zh": "一张卡牌！"
+    },
+    {
+      "code": "gml_Object_VsUnl_Evil_BigPylon_Alarm_4",
+      "rel": 0,
+      "h": "0addbddd",
+      "zh": "求你住手……别再折磨我了！"
+    },
+    {
+      "code": "gml_Object_VsUnl_Evil_BigPylon_Alarm_5",
+      "rel": 80,
+      "h": "e1f028f1",
+      "zh": "终于……复仇的时刻归我所有！"
+    },
+    {
+      "code": "gml_Object_VsUnl_Haunt_ItemTravel_Step_0",
+      "rel": 640,
+      "h": "1a7879f2",
+      "zh": "折磨永无止境……只是换了模样！"
+    },
+    {
+      "code": "gml_Object_VsUnl_UnlockHusk_Create_0",
+      "rel": 192,
+      "h": "ebaed1b0",
+      "zh": "终结之时已然降临……"
+    }
+  ]
+}

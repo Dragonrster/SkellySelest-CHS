@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.win
+*.win.bak
+*.win.tmp
+*.dat
+*.exe
+*.dll
+*.ini
+.DS_Store
+Thumbs.db
